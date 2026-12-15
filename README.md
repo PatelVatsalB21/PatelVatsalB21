@@ -1,6 +1,6 @@
 <img src="https://github.com/PatelVatsalB21/PatelVatsalB21/blob/main/profileIntro.svg" alt="Footer" width="1000">
 
-I am student of **Electronics & Communication Engineering** at **[VGEC](https://www.vgecg.ac.in/)**, fond of learning new things. I am an an Electronics Engineer, an AI Enthusiast, an Android Developer and an Opensource Explorer.
+An Electronics Engineer, and an Opensource Explorer.
 
 <details >
     <summary> &#x1f4c8; GitHub Stats </summary>
@@ -18,12 +18,6 @@ I am student of **Electronics & Communication Engineering** at **[VGEC](https://
       <a href="https://patelvatsalb21.github.io/" alt="Portfolio"><img src="https://github.com/PatelVatsalB21/PatelVatsalB21/blob/main/portfolio.png" width="18px"></a>
       &nbsp;&nbsp;&nbsp; <a href="https://twitter.com/VatsalP68888638" alt="Twitter"><img src="http://i.imgur.com/wWzX9uB.png"></a>
       &nbsp;&nbsp;&nbsp; <a href="https://www.linkedin.com/in/vatsal-patel-919691193/" alt="Linkedin"><img src="https://github.com/PatelVatsalB21/PatelVatsalB21/blob/main/linkedin-3-16.png"></a>
-  </p>
-  
-   <p align="center">
-    <a href="https://visitor-badge.glitch.me/badge?page_id=PatelVatsalB21.PatelVatsalB21">
-      <img align="center" src="https://visitor-badge.glitch.me/badge?page_id=PatelVatsalB21.PatelVatsalB21">
-    </a>
   </p>
   
 </p>
